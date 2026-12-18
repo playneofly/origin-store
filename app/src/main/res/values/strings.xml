@@ -2,18 +2,18 @@
 <resources>
 
     <!-- The Android strings follow the Material Design writing style: https://m3.material.io/foundations/content-design and https://m1.material.io/style/writing.html The guidelines are only available in English, but they are intended to apply to all languages. -->
-    <string name="app_name_full">F-Droid</string>
-    <string name="app_name_basic">F-Droid Basic</string>
+    <string name="app_name_full">Origin</string>
+    <string name="app_name_basic">Origin Basic</string>
     <!-- The app name of nightly builds, shortened to fit reduced space for app names -->
-    <string name="app_name_full_nightly">F-Nightly</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
     <!-- The app name of nightly builds, shortened to fit reduced space for app names -->
-    <string name="app_name_basic_nightly">F-Nightly Basic</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
 
     <string name="menu_about">About</string>
     <string name="menu_discover">Discover</string>
     <string name="menu_apps_my">My apps</string>
 
-    <string name="onboarding_title">Welcome to F-Droid</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_intro">Your trusted home for Free and Open Source Mobile Apps</string>
     <string name="onboarding_online">We\'ll get your apps ready while you set up</string>
     <string name="onboarding_metered_title">Download with mobile data</string>
@@ -21,7 +21,7 @@
     <string name="onboarding_wifi_title">Wait for Wi-Fi</string>
     <string name="onboarding_wifi_summary">Starts when you\'re connected</string>
     <string name="onboarding_permission_title">Permissions</string>
-    <string name="onboarding_permission_summary">F-Droid needs these permissions to function properly</string>
+    <string name="onboarding_permission_summary">Origin needs these permissions to function properly</string>
     <string name="onboarding_permission_install_apps_title">Install apps</string>
     <string name="onboarding_permission_install_apps_summary">Required for installing and updating apps\nNavigate back when approved</string>
     <string name="onboarding_permission_notifications_title">Notifications</string>
@@ -220,9 +220,9 @@
     <string name="app_details_permissions_title_runtime">Runtime (%d)</string>
     <string name="app_details_permissions_title_custom">Custom (%d)</string>
 
-    <string name="about_title_full">About F-Droid</string>
-    <string name="about_title_basic">About F-Droid Basic</string>
-    <string name="about_text">Apps on F-Droid are free and open source software (FOSS), they respect your privacy, and they\'re available for anyone to see the source code, build on and improve.\n\nApp distribution is transparent, privacy-respecting, and accountable, setting a standard that challenges the mobile ecosystem to do better.\n\nF-Droid\'s impact is measured not just in apps published, but in the freedom, trust, and digital rights it helps protect.\n\nHelp F-Droid to protect community-powered innovation and continue our mission of openness, privacy, and user empowerment.</string>
+    <string name="about_title_full">About Origin</string>
+    <string name="about_title_basic">About Origin Basic</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="about_license_text">This program is Free Software. You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.</string>
     <string name="about_version">Version</string>
     <string name="about_forum">Support forum</string>
@@ -502,7 +502,7 @@
     <string name="swap_view_available_networks">Tap to open available networks</string>
     <string name="swap_switch_to_wifi">Tap to switch to a Wi-Fi network</string>
     <string name="open_qr_code_scanner">Open QR scanner</string>
-    <string name="swap_welcome">Welcome to F-Droid!</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
     <string name="swap_confirm_connect">Do you want to get apps from %1$s now?</string>
     <string name="swap_scan_or_type_url">One person needs to scan the code, or type the URL of the other in a browser.
     </string>
@@ -531,7 +531,7 @@
     <string name="swap_wifi_device_name">Device name</string>
     <string name="swap_cant_find_peers">Can\'t find who you\'re looking for?</string>
     <!-- This is a button label, it must be the right size, or the layout gets messed up. It should be less than 15 characters. -->
-    <string name="swap_send_fdroid">Send F-Droid</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="apps">Apps</string>
     <!-- This is a screen title, it should be maximum 25 characters -->
     <string name="swap_connecting">Connecting</string>
@@ -559,8 +559,8 @@
     <string name="theme_dark">Dark</string>
     <string name="theme_follow_system">Follow system</string>
 
-    <string name="crash_dialog_title">F-Droid has crashed</string>
-    <string name="crash_dialog_title_old">F-Droid had crashed</string>
+    <string name="crash_dialog_title">Origin has crashed</string>
+    <string name="crash_dialog_title_old">Origin had crashed</string>
 
     <string name="crash_report_text">An unexpected error occurred.
         This is not your fault.
