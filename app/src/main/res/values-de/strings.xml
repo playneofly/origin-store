@@ -334,7 +334,7 @@
     <string name="pref_proxy_enabled">Verwendet %s für die Verbindung</string>
     <string name="pref_proxy_hint">Der Proxy muss im Format „Host:Port“ angegeben werden</string>
     <string name="pref_proxy_error">Ungültiges Proxy-Format</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install. Origin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish. You can inspect, study, and improve the Origin source code under its applicable open-source license.</string>
     <string name="about_license_text">Dieses Programm ist Freie Software. Du darfst es unter den Bedingungen der GNU General Public License, wie sie von der Free Software Foundation veröffentlicht wurde, weitergeben und/oder verändern, und zwar entweder gemäß Version 3 der Lizenz oder einer späteren Version.</string>
     <string name="dialog_metered_title">Mit mobilen Daten fortsetzen?</string>
     <string name="dialog_metered_text">Für das Herunterladen von %1$s können je nach Datentarif Gebühren anfallen</string>
