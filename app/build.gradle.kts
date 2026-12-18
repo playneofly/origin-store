@@ -24,6 +24,7 @@ android {
     // Version code: XXXYYYZNN
     versionCode = 2001001
     versionName = "2.1.0-alpha1"
+    resourceConfigurations += listOf("fa", "en", "he")
 
     testInstrumentationRunner = "org.fdroid.HiltTestRunner"
   }
