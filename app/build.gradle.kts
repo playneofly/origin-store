@@ -14,7 +14,6 @@ plugins {
 android {
   namespace = "org.fdroid"
   compileSdk = libs.versions.compileSdk.get().toInt()
-  compileSdkMinor = 2
 
   defaultConfig {
     applicationId = "org.fdroid"
