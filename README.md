@@ -16,7 +16,7 @@ Origin's catalog is intended to cover:
 
 The versioned catalog seed lives at `app/src/main/assets/origin_catalog.json`. It currently contains 25 curated entries across communication, social, media, tools, education, productivity, open-source software, and casual games. It defines stable app IDs, package names, categories, publisher pages, listing URLs, and an explicit installation policy for each entry.
 
-The existing F-Droid discovery and search screens are repository-driven: they query the local database populated from enabled repository indexes, rather than being limited to this 25-entry seed. The seed is a separate foundation for Origin-specific featured collections and cross-source listings; it is not yet wired into those screens.
+The existing F-Droid discovery and search screens are repository-driven: they query the local database populated from enabled repository indexes, rather than being limited to this 25-entry seed. The seed is a separate foundation for Origin-specific featured collections and cross-source listings; it is not yet wired into those screens. The Discover popular-app carousel also has an expanded package shortlist, resolved against the live repository database so unavailable packages are simply omitted.
 
 ## Distribution and installation safety
 
