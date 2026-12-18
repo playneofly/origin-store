@@ -340,7 +340,7 @@
     <string name="pref_proxy_error">Formato de proxy invalido</string>
     <string name="pref_category_network">Red</string>
     <string name="pref_mirror_chooser_title">Descargar la replica seleccionada</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin es una tienda de aplicaciones Android de código abierto centrada en facilitar el descubrimiento y la instalación de aplicaciones libres y de código abierto. Origin se basa en el cliente F-Droid y conserva su tecnología principal de distribución de aplicaciones de código abierto. El proyecto tiene una identidad independiente; los repositorios de aplicaciones son responsables de las aplicaciones y los metadatos que publican. Puedes consultar, estudiar y mejorar el código fuente de Origin conforme a su licencia de código abierto.</string>
     <string name="about_license_text">Este programa es software libre. Puede redistribuirlo y/o modificarlo según los términos de la Licencia Pública General de GNU, tal y como la ha publicado la Free Software Foundation, ya sea la versión 3 de la licencia o cualquier versión posterior.</string>
     <string name="dialog_metered_title">Continuar con datos móviles?</string>
     <string name="dialog_metered_text">Descargar %1$s puede generar cargos dependiendo de tu plan de datos</string>
