@@ -31,38 +31,22 @@
       "sortOrder": 50
     },
     {
+      "id": "education",
+      "title": "Education",
+      "sortOrder": 60
+    },
+    {
+      "id": "productivity",
+      "title": "Productivity",
+      "sortOrder": 70
+    },
+    {
       "id": "open_source",
       "title": "Open Source",
-      "sortOrder": 60
+      "sortOrder": 80
     }
   ],
   "apps": [
-    {
-      "id": "call-of-duty-mobile",
-      "name": "Call of Duty: Mobile",
-      "packageName": "com.activision.callofduty.shooter",
-      "categoryId": "games",
-      "kind": "game",
-      "distribution": "official_store_listing",
-      "listingUrl": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
-      "publisherUrl": "https://www.callofduty.com/mobile",
-      "installPolicy": "official_store_handoff",
-      "featured": true,
-      "ageRating": "17+"
-    },
-    {
-      "id": "pubg-mobile",
-      "name": "PUBG MOBILE",
-      "packageName": "com.tencent.ig",
-      "categoryId": "games",
-      "kind": "game",
-      "distribution": "official_store_listing",
-      "listingUrl": "https://play.google.com/store/apps/details?id=com.tencent.ig",
-      "publisherUrl": "https://www.pubgmobile.com/",
-      "installPolicy": "official_store_handoff",
-      "featured": true,
-      "ageRating": "Teen"
-    },
     {
       "id": "telegram",
       "name": "Telegram",
@@ -157,6 +141,78 @@
       "listingUrl": "https://f-droid.org/packages/net.osmand.plus/",
       "publisherUrl": "https://osmand.net/",
       "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "packageName": "com.duolingo",
+      "categoryId": "education",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+      "publisherUrl": "https://www.duolingo.com/",
+      "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "packageName": "org.mozilla.firefox",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+      "publisherUrl": "https://www.mozilla.org/firefox/browsers/mobile/android/",
+      "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "packageName": "com.google.android.apps.maps",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+      "publisherUrl": "https://www.google.com/maps",
+      "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom Workplace",
+      "packageName": "us.zoom.videomeetings",
+      "categoryId": "communication",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+      "publisherUrl": "https://zoom.us/",
+      "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "packageName": "com.discord",
+      "categoryId": "social",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.discord",
+      "publisherUrl": "https://discord.com/",
+      "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "khan-academy",
+      "name": "Khan Academy",
+      "packageName": "org.khanacademy.android",
+      "categoryId": "education",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+      "publisherUrl": "https://www.khanacademy.org/",
+      "installPolicy": "official_store_handoff",
       "featured": false
     }
   ]
