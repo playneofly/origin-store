@@ -334,7 +334,7 @@
     <string name="pref_proxy_enabled">使用 %s 连接</string>
     <string name="pref_proxy_hint">代理的预期格式为 host:port</string>
     <string name="pref_proxy_error">无效的代理格式</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin\'s source code under its applicable open-source license.</string>
     <string name="about_license_text">本应用是自由软件。您可以按照自由软件基金会发布的 GNU 通用公共许可证第三版或任何之后的版本的条款重新分发或修改它。</string>
     <string name="dialog_metered_title">继续使用移动数据吗？</string>
     <string name="dialog_metered_text">根据您的数据套餐下载 %1$s 会造成费用</string>
