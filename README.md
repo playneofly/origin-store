@@ -14,7 +14,9 @@ Origin's catalog is intended to cover:
 - Tools, utilities, education, and productivity
 - Free and open-source applications
 
-The first versioned catalog seed lives at `app/src/main/assets/origin_catalog.json`. It defines stable app IDs, package names, categories, publisher pages, listing URLs, and an explicit installation policy for each entry.
+The versioned catalog seed lives at `app/src/main/assets/origin_catalog.json`. It currently contains 25 curated entries across communication, social, media, tools, education, productivity, open-source software, and casual games. It defines stable app IDs, package names, categories, publisher pages, listing URLs, and an explicit installation policy for each entry.
+
+The existing F-Droid discovery and search screens are repository-driven: they query the local database populated from enabled repository indexes, rather than being limited to this 25-entry seed. The seed is a separate foundation for Origin-specific featured collections and cross-source listings; it is not yet wired into those screens.
 
 ## Distribution and installation safety
 
@@ -23,6 +25,7 @@ Catalog presence does not mean that Origin hosts or redistributes an APK.
 - `trusted_repository`: installation is handled through a configured repository whose metadata and APK signatures can be verified by the existing F-Droid installation stack.
 - `official_store_handoff`: the catalog currently points to the publisher's official listing. Origin must not label this as a direct in-app APK install.
 - Direct APK delivery may only be enabled when an official publisher source is available and the downloaded package's signing identity can be verified before installation.
+- A Play Store listing URL is metadata, not an APK download URL. Apps without an authorized APK source must use an official-store handoff rather than a fake in-app download button.
 
 Origin will not use random APK mirror links as trusted download sources, and it will not silently replace an installed app signed by a different publisher key.
 
