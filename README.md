@@ -1,8 +1,30 @@
 # Origin Store
 
-Origin Store is an open-source Android app store for discovering and installing free and open-source applications.
+Origin Store is an Android app store designed to bring open-source software and popular mainstream apps and games together in one catalog.
 
-This project is based on the [F-Droid client](https://gitlab.com/fdroid/fdroidclient) and builds on its established app-distribution technology. Origin has its own product name and presentation while preserving the upstream project's applicable license and notices.
+The project is based on the [F-Droid client](https://gitlab.com/fdroid/fdroidclient), reusing its repository, metadata, download, and Android installation foundations. Origin's broader catalog is being added alongside—not in place of—the existing trusted repository system.
+
+## Catalog scope
+
+Origin's catalog is intended to cover:
+
+- Games, including major mobile titles
+- Social networks and communication apps
+- Music, video, and entertainment
+- Tools, utilities, education, and productivity
+- Free and open-source applications
+
+The first versioned catalog seed lives at `app/src/main/assets/origin_catalog.json`. It defines stable app IDs, package names, categories, publisher pages, listing URLs, and an explicit installation policy for each entry.
+
+## Distribution and installation safety
+
+Catalog presence does not mean that Origin hosts or redistributes an APK.
+
+- `trusted_repository`: installation is handled through a configured repository whose metadata and APK signatures can be verified by the existing F-Droid installation stack.
+- `official_store_handoff`: the catalog currently points to the publisher's official listing. Origin must not label this as a direct in-app APK install.
+- Direct APK delivery may only be enabled when an official publisher source is available and the downloaded package's signing identity can be verified before installation.
+
+Origin will not use random APK mirror links as trusted download sources, and it will not silently replace an installed app signed by a different publisher key.
 
 ## Editions
 
