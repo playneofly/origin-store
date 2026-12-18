@@ -6,6 +6,11 @@ on:
     paths:
       - '**'
       - '.github/workflows/build-apks.yml'
+  pull_request:
+    branches: [master]
+    paths:
+      - '**'
+      - '.github/workflows/build-apks.yml'
   workflow_dispatch:
 
 permissions:
