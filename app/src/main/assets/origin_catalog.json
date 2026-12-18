@@ -314,11 +314,11 @@
     {
       "id": "keepassdx",
       "name": "KeePassDX",
-      "packageName": "com.kunzisoft.keepass.free",
+      "packageName": "com.kunzisoft.keepass.libre",
       "categoryId": "tools",
       "kind": "app",
       "distribution": "fdroid_repository",
-      "listingUrl": "https://f-droid.org/packages/com.kunzisoft.keepass.free/",
+      "listingUrl": "https://f-droid.org/packages/com.kunzisoft.keepass.libre/",
       "publisherUrl": "https://www.keepassdx.com/",
       "installPolicy": "trusted_repository",
       "featured": false
