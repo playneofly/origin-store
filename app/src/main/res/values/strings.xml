@@ -370,7 +370,7 @@
 
     <string name="search_my_apps_hint">Search installed apps</string>
 
-    <string name="local_repo_running">F-Droid is ready to swap</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="touch_to_configure_local_repo">Touch to view details and allow others to swap your apps.</string>
     <string name="deleting_repo">Deleting current repo…</string>
     <string name="linking_apks">Linking APKs into the repo…</string>
@@ -394,7 +394,7 @@
     <string name="panic_hide_warning_message">In a panic event, this will show the Calculator icon and name for this app on the home screen and app drawer. Use App icon settings to restore the default icon and name.\n\nNote: Notifications will always use the default icon and name.</string>
     <string name="panic_app_unknown_app">an unknown app</string>
     <string name="allow">Allow</string>
-    <string name="panic_hide_migration_title">New F-Droid changed app hiding</string>
+    <string name="panic_hide_migration_title">Origin has updated app-hiding behavior</string>
     <string name="panic_hide_migration_message">The calculator function was removed, but you can still change the app icon permanently via the \"app icon\" and \"panic button\" settings.</string>
     <string name="panic_hide_migration_button">Review settings</string>
 
@@ -476,12 +476,12 @@
     <string name="nearby_splash__download_apps_from_people_nearby">No internet? Get apps from people near you!</string>
     <!-- The word "nearby" should be the same as used for Google/Android Nearby. This is a button label, it should ideally be 10-20 characters. -->
     <string name="nearby_splash__find_people_button">Find people nearby</string>
-    <string name="nearby_splash__both_parties_need_fdroid">Both parties need %1$s to use nearby.</string>
+    <string name="nearby_splash__both_parties_need_fdroid">Both devices need Origin to use Nearby Share.</string>
     <string name="nearby_splash__read_external_storage">Search SD Card for repos and mirrors.</string>
     <string name="nearby_splash__document_tree">Search USB OTG for repos and mirrors.</string>
     <!-- This is a button label for a small button, the text needs to be under 10 characters, the shorter the better. Also, a literal translation probably will miss the point. "Try it" is more a saying than two words. Google has been pushing these short buttons, like "Got it" and "Try now" so this button is trying to match those buttons in Android. -->
     <string name="nearby_splash__request_permission">Search now</string>
-    <string name="nearby_splach__external_storage_permission_explainer">F-Droid can search for repos and mirrors on your SD Card, but needs your permission to do so.</string>
+    <string name="nearby_splach__external_storage_permission_explainer">Origin can search for repositories and mirrors on your SD card, but needs your permission.</string>
     <string name="nearby_splace__external_storage_permission_button">Try it</string>
 
     <string name="swap_join_same_wifi">Join the same Wi-Fi as your friend</string>
@@ -539,7 +539,7 @@
     <string name="swap_confirm">Confirm swap</string>
     <string name="swap_qr_isnt_for_swap">The QR code you scanned doesn\'t look like a swap code.</string>
     <string name="use_bluetooth">Use Bluetooth</string>
-    <string name="swap_connection_indexv0_error">You\'re trying to connect to someone with an outdated version of F-Droid. To connect they have to upgrade their F-Droid app. They can use swap to update their F-Droid app from you.</string>
+    <string name="swap_connection_indexv0_error">You're trying to connect to someone using an outdated version of Origin. They need to update Origin before connecting. They can use Nearby Share to receive the updated app from you.</string>
     <string name="swap_toast_using_path">Using %1$s</string>
     <string name="swap_toast_invalid_url">Invalid URL for swapping: %1$s</string>
     <string name="swap_toast_hotspot_enabled">Wi-Fi hotspot enabled</string>
@@ -559,8 +559,8 @@
     <string name="theme_dark">Dark</string>
     <string name="theme_follow_system">Follow system</string>
 
-    <string name="crash_dialog_title">Origin has crashed</string>
-    <string name="crash_dialog_title_old">Origin had crashed</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
 
     <string name="crash_report_text">An unexpected error occurred.
         This is not your fault.
@@ -653,7 +653,7 @@
 
     <string name="expand">Expand</string>
     <string name="collapse">Collapse</string>
-    <string name="call_to_action_keepandroidopen">F-Droid is under threat. Google is changing the way you install apps on your device. We need your help.</string>
+    <string name="call_to_action_keepandroidopen">Origin supports open app distribution. Help keep Android app installation open and user-controlled.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
 
     <string name="icon_title">App icon</string>
