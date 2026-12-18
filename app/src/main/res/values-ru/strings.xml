@@ -418,7 +418,7 @@
     <string name="app_details_incompatible_version">Несовместимо • Установка, скорее всего, завершится сбоем</string>
     <string name="first_start_metered">Вы используете мобильный интернет, при этом будет загружено более 10 МБ. Нажмите Скачать репозитории, чтобы в любом случае начать загрузку.</string>
     <string name="first_start_button">Скачать репозитории</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install. Origin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish. You can inspect, study, and improve the Origin source code under its applicable open-source license.</string>
     <string name="about_license_text">Эта программа является свободным программным обеспечением. Вы можете распространять ее и/или изменять в соответствии с условиями General Public License GNU, опубликованной Фондом свободного программного обеспечения, — версии 3 или любой более поздней версии.</string>
     <string name="repo_has_update_error">Ошибки обновления</string>
     <string name="status_downloading">Загрузка: %s/s</string>
