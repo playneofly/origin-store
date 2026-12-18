@@ -360,7 +360,7 @@
     <string name="sdk_min_version">%1$s (mini)</string>
     <string name="sdk_target_version">%1$s (cible)</string>
     <string name="sdk_max_version">%1$s (maxi)</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install. Origin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish. You can inspect, study, and improve the Origin source code under its applicable open-source license.</string>
     <string name="app_no_compatible_signer">Impossible de mettre à jour cette application, car toutes les versions ont une signature incompatible\n\nSi vous ne recevez pas de mise à jour par d\'autres moyens, il peut être nécessaire de désinstaller et réinstaller cette application. Les données de l\'application seront perdues.</string>
     <string name="app_no_compatible_signer_in_this_repo">Impossible de mettre à jour cette application, car il n\'y a pas de versions compatible dans le dépôt préféré\n\nEssayez de changer votre dépôt préféré</string>
     <string name="signer_colon">Signataire : %1$s</string>
