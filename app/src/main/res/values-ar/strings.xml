@@ -347,7 +347,7 @@
     <string name="pref_proxy_enabled">يستخدم %s للاتصال</string>
     <string name="pref_proxy_hint">من المتوقع أن يكون الوسيط بتنسيق المضيف:منفذ</string>
     <string name="pref_proxy_error">صيغة الوسيط غير صالحة</string>
-    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin\'s source code under its applicable open-source license.</string>
     <string name="about_license_text">هذا البرنامج هو برمجية حرة. يمكنك إعادة توزيعه و/أو تعديله بموجب شروط رخصة جنو العمومية كما نشرتها مؤسسة البرمجيات الحرة، سواء الإصدار الثالث من الرخصة، أو أي إصدار لاحق.</string>
     <string name="dialog_metered_title">استمر باستخدام بيانات الجوّال؟</string>
     <string name="dialog_metered_text">قد تترتب رسوم على تنزيل %1$s وذلك حسب باقة البيانات الخاصة بك</string>
