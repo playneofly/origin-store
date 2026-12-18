@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "origin-main",
+  "catalogName": "Origin Store",
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-19",
+  "categories": [
+    { "id": "games", "title": "Games", "sortOrder": 10 },
+    { "id": "social", "title": "Social", "sortOrder": 20 },
+    { "id": "communication", "title": "Communication", "sortOrder": 30 },
+    { "id": "media", "title": "Music & Video", "sortOrder": 40 },
+    { "id": "tools", "title": "Tools", "sortOrder": 50 },
+    { "id": "open_source", "title": "Open Source", "sortOrder": 60 }
+  ],
+  "apps": [
+    {
+      "id": "call-of-duty-mobile",
+      "name": "Call of Duty: Mobile",
+      "packageName": "com.activision.callofduty.shooter",
+      "categoryId": "games",
+      "kind": "game",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+      "publisherUrl": "https://www.callofduty.com/mobile",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "pubg-mobile",
+      "name": "PUBG MOBILE",
+      "packageName": "com.tencent.ig",
+      "categoryId": "games",
+      "kind": "game",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.tencent.ig",
+      "publisherUrl": "https://www.pubgmobile.com/",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "packageName": "org.telegram.messenger",
+      "categoryId": "communication",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+      "publisherUrl": "https://telegram.org/android",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp Messenger",
+      "packageName": "com.whatsapp",
+      "categoryId": "communication",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.whatsapp",
+      "publisherUrl": "https://www.whatsapp.com/android",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "packageName": "com.instagram.android",
+      "categoryId": "social",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.instagram.android",
+      "publisherUrl": "https://www.instagram.com/",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "packageName": "com.spotify.music",
+      "categoryId": "media",
+      "kind": "app",
+      "distribution": "official_store_listing",
+      "listingUrl": "https://play.google.com/store/apps/details?id=com.spotify.music",
+      "publisherUrl": "https://www.spotify.com/",
+      "installPolicy": "official_store_handoff",
+      "featured": true
+    },
+    {
+      "id": "vlc",
+      "name": "VLC for Android",
+      "packageName": "org.videolan.vlc",
+      "categoryId": "open_source",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.videolan.vlc/",
+      "publisherUrl": "https://www.videolan.org/vlc/download-android.html",
+      "installPolicy": "trusted_repository",
+      "featured": true
+    },
+    {
+      "id": "newpipe",
+      "name": "NewPipe",
+      "packageName": "org.schabi.newpipe",
+      "categoryId": "open_source",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.schabi.newpipe/",
+      "publisherUrl": "https://newpipe.net/",
+      "installPolicy": "trusted_repository",
+      "featured": true
+    },
+    {
+      "id": "kde-connect",
+      "name": "KDE Connect",
+      "packageName": "org.kde.kdeconnect_tp",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.kde.kdeconnect_tp/",
+      "publisherUrl": "https://kdeconnect.kde.org/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "osmand",
+      "name": "OsmAnd",
+      "packageName": "net.osmand.plus",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/net.osmand.plus/",
+      "publisherUrl": "https://osmand.net/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    }
+  ]
+}
