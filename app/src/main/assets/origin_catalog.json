@@ -5,12 +5,36 @@
   "catalogVersion": 1,
   "updatedAt": "2026-12-19",
   "categories": [
-    { "id": "games", "title": "Games", "sortOrder": 10 },
-    { "id": "social", "title": "Social", "sortOrder": 20 },
-    { "id": "communication", "title": "Communication", "sortOrder": 30 },
-    { "id": "media", "title": "Music & Video", "sortOrder": 40 },
-    { "id": "tools", "title": "Tools", "sortOrder": 50 },
-    { "id": "open_source", "title": "Open Source", "sortOrder": 60 }
+    {
+      "id": "games",
+      "title": "Games",
+      "sortOrder": 10
+    },
+    {
+      "id": "social",
+      "title": "Social",
+      "sortOrder": 20
+    },
+    {
+      "id": "communication",
+      "title": "Communication",
+      "sortOrder": 30
+    },
+    {
+      "id": "media",
+      "title": "Music & Video",
+      "sortOrder": 40
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "sortOrder": 50
+    },
+    {
+      "id": "open_source",
+      "title": "Open Source",
+      "sortOrder": 60
+    }
   ],
   "apps": [
     {
@@ -23,7 +47,8 @@
       "listingUrl": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
       "publisherUrl": "https://www.callofduty.com/mobile",
       "installPolicy": "official_store_handoff",
-      "featured": true
+      "featured": true,
+      "ageRating": "17+"
     },
     {
       "id": "pubg-mobile",
@@ -35,7 +60,8 @@
       "listingUrl": "https://play.google.com/store/apps/details?id=com.tencent.ig",
       "publisherUrl": "https://www.pubgmobile.com/",
       "installPolicy": "official_store_handoff",
-      "featured": true
+      "featured": true,
+      "ageRating": "Teen"
     },
     {
       "id": "telegram",
