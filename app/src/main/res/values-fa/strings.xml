@@ -4,7 +4,7 @@
     <string name="delete">حذف</string>
     <string name="updates">به‌روز رسانی</string>
     <string name="no_such_app">چنین کاره‌ای پیدا نشد.</string>
-    <string name="about_title_full">دربارهٔ اف‌دروید</string>
+    <string name="about_title_full">About Origin</string>
     <string name="app_installed">نصب شده</string>
     <string name="ok">تأیید</string>
     <string name="yes">بله</string>
@@ -19,7 +19,7 @@
     <string name="menu_source">کد مبدأ</string>
     <string name="display">نمایش</string>
     <string name="theme">زمینه</string>
-    <string name="app_name_full">اف‌دروید</string>
+    <string name="app_name_full">Origin</string>
     <string name="SignatureMismatch">نگارش جدید با کلیدی متفاوت با قبلی امضا شده است. برای نصب نگارش جدید، باید نخست نگارش قدیمی را حذف کرد. لطفاً این کار را انجام داده و دوباره تلاش کنید. (به خاطر داشته باشید که حذف نصب، تمام داده‌های ذخیره شدهٔ کاره در حافظهٔ داخلی را پاک می‌کند)</string>
     <string name="version">نگارش</string>
     <string name="about_version">نگارش</string>
@@ -41,7 +41,7 @@
     <string name="menu_website">پایگاه وب</string>
     <string name="menu_changelog">گزارش دگرگونی</string>
     <string name="menu_upgrade">به‌روز رسانی</string>
-    <string name="local_repo_running">اف‌دروید آمادهٔ تاخت زدن است</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="touch_to_configure_local_repo">برای دیدن جزییات و اجازه به دیگران برای تاخت زدن کاره‌هایتان، لمس کنید.</string>
     <string name="deleting_repo">حذف کردن مخزن کنونی…</string>
     <string name="icon">نقشک</string>
@@ -64,7 +64,7 @@
     <string name="swap_view_available_networks">برای گشودن شبکه‌های موجود، لمس کنید</string>
     <string name="swap_switch_to_wifi">برای تعویض به یک شبکهٔ وای‌فای، ضربه بزنید</string>
     <string name="open_qr_code_scanner">گشودن پویشگر پاس</string>
-    <string name="swap_welcome">به اف‌دروید خوش آمدید!</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
     <string name="swap_confirm_connect">می‌خواهید اکنون کاره‌ها را از %1$s بگیرید؟</string>
     <string name="swap_scan_or_type_url">لازم است یک نفر رمز دیگری را پوییده، یا نشانیش را در مرورگری بنویسد.</string>
     <string name="swap_choose_apps">گزینش کاره‌ها</string>
@@ -81,7 +81,7 @@
     <string name="swap_not_visible_wifi">ناآشکار از طریق وای‌فای</string>
     <string name="swap_wifi_device_name">نام افزاره</string>
     <string name="swap_cant_find_peers">نمی‌توانید کسی که به دنبالش هستید را بیابید؟</string>
-    <string name="swap_send_fdroid">فرستادن اف‌دروید</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="swap_connecting">درحال اتصال</string>
     <string name="swap_confirm">تأیید تاخت زدن</string>
     <string name="theme_light">روشن</string>
@@ -91,7 +91,7 @@
     <string name="swap_join_same_wifi_desc">برای تاخت زدن با استفاده از وای‌فای، مطمئن شوید که روی شبکهٔ یکسانی هستید. اگر به شبکهٔ یکسان دسترسی ندارید، یکیتان می‌تواند یک نقطهٔ اتّصال وای‌فای ایجاد کند.</string>
     <string name="swap_qr_isnt_for_swap">رمز QRای که پوییدید، شبیه یک رمز تاخت‌زنی نیست.</string>
     <string name="menu_email">فرستادن رایانامه به نگارنده</string>
-    <string name="crash_dialog_title">اف‌دروید فروپاشید</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
     <string name="swap_stopping_wifi">متوقّف کردن وای‌فای…</string>
     <string name="installing">در حال نصب…</string>
     <string name="install_error_notify_title">خطا در نصب %s</string>
@@ -175,8 +175,8 @@
     <string name="apps">کاره‌ها</string>
     <string name="swap_wifi_vpn_conflict">با وی‌پی‌ان فعّال تداخل دارد!</string>
     <string name="menu_release_channel_beta">اجازهٔ به‌روز رسانی‌های آزمایشی</string>
-    <string name="app_name_basic">اف‌دروید پایه</string>
-    <string name="about_title_basic">دربارهٔ اف‌دروید پایه</string>
+    <string name="app_name_basic">Origin Basic</string>
+    <string name="about_title_basic">About Origin Basic</string>
     <string name="copied_to_clipboard">در تخته‌گیره رونوشت شد</string>
     <string name="turn_on_wifi">روشن کردن وای‌فای</string>
     <string name="nearby_splace__external_storage_permission_button">بیازماییدش</string>
@@ -249,9 +249,9 @@
         <item quantity="one">به‌روز رسانی‌ موجود: %1$d</item>
         <item quantity="other">به‌روز رسانی‌‌های موجود: %1$d</item>
     </plurals>
-    <string name="crash_dialog_title_old">اف‌دروید فروپاشید</string>
-    <string name="app_name_full_nightly">اف‌شبانه</string>
-    <string name="app_name_basic_nightly">اف‌شبانهٔ پایه</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
     <string name="call_to_action_keepandroidopen">اف‌دروید در خطر است. گوگل دارد شیوهٔ نصب کاره‌ها روی افزاره‌تان را تغییر می‌دهد. نیازمند یاریتانیم.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="menu_about">درباره</string>
@@ -412,7 +412,7 @@
     <string name="crash_report_text">خطایی غیرمنتظره رخ داد. تقصیر شما نیست. می‌خواهید حزییات را برای کمک به رفع مشکل رایانامه کنید؟</string>
     <string name="app_no_compatible_signer">نمی‌توان این کاره را به‌روز کرد؛ چرا که همهٔ نگارش‌ها امضایی ناسازگار دارند\n\nاگر از روش‌های دیگر به‌روز رسانی دریافت نمی‌کنید شاید لازم باشد این کاره را حذف و دوباره نصب کنید. داده‌های کاره از دست خواهد رفت.</string>
     <string name="about_license_text">این برنامه نرم‌افزار آزاد است. می‌توانید با شرایط نگارش ۳ یا هر نگارش بالاتری از پروانهٔ جامع همگانی گنو که به دست بنیاد نرم‌افزار آزاد منتشر شده بازتوزیعش کرده یا تغییرش دهید.</string>
-    <string name="about_text">کاره‌های روی اف‌دروید نرم‌افزار آزادند که به محرمانگیتان احترام گذاشته و همگان می‌توانند آن‌ها را استفاده، مطالعه و توزیع کرده و تغییرشان دهند.\n\nتوزیع کاره‌ها شفّاف، با احترام به محرمانگی و پاسخگوست و استانداردی را تنظیم می‌کند که زیست‌بوم همراه را برای عملکرد بهتر به چالش می‌کشد.\n\nتأثیر اف‌دروید نه تنها با کاره‌های منتشره‌اش که با آزادی، اعتماد و حقوق دیجیتالی که به محافظت از آن‌ها کمک می‌کند سنجیده می‌شود.\n\nبه اف‌دروید کمک کنید تا از نوآوری‌های قدرت گرفته از اجتماع محافظت کرده و مأموریتمان را در باز بودن، محرمانگی و توانمندسازی ادامه دهیم.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="search_history">جست‌وجوهای اخیر</string>
     <string name="status_downloading">بار گرفتن با %s/ث</string>
     <string name="status_downloading_remaining">‫‏%1$s مانده</string>
@@ -494,7 +494,7 @@
     <string name="notification_privileged_extension_migration_title">به‌روز رسانی نیازمند کنش دستی!</string>
     <string name="notification_privileged_extension_migration_title_sdk25">«منابع ناشناخته» به کار نیفتاده!</string>
     <string name="notification_privileged_extension_migration_text">%1$sاکنون کاره‌ را با نصب کنندهٔ توکار اندروید نصب می‌کند. برای استفاده از این نصب کننده باید اجازهٔ «منبع‌های ناشناس» را به %1$s داده و نخستین بار نصب هر برنامه را تأیید کنید.</string>
-    <string name="onboarding_title">به اف‌دروید خوش آمدید</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_permission_notifications_title">آگاهی‌ها</string>
     <string name="app_beta_opt_in">گرفتن خودکار به‌روز رسانی‌های آزمایشی</string>
     <string name="onboarding_intro">خانهٔ مطمئنتان برای نرم‌افزارهای آزاد همراه</string>

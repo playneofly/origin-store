@@ -6,7 +6,7 @@
     <string name="delete">Удалить</string>
     <string name="updates">Обновления</string>
     <string name="no_such_app">Приложение не найдено.</string>
-    <string name="about_title_full">О F-Droid</string>
+    <string name="about_title_full">About Origin</string>
     <string name="about_version">Версия</string>
     <string name="app_installed">Установлена</string>
     <string name="app_inst_known_source">Установлено (из %s)</string>
@@ -29,7 +29,7 @@
     <string name="menu_source">Исходный код</string>
     <string name="menu_upgrade">Обновить</string>
     <string name="display">Вид</string>
-    <string name="local_repo_running">F-Droid готов к обмену</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="deleting_repo">Удаление текущего репозитория…</string>
     <string name="linking_apks">Включение APK-файлов в репозиторий…</string>
     <string name="icon">Значок</string>
@@ -44,7 +44,7 @@
     <string name="swap_no_wifi_network">Сеть отсутствует</string>
     <string name="swap_view_available_networks">Нажмите, чтобы открыть доступные сети</string>
     <string name="open_qr_code_scanner">Открыть сканер QR-кодов</string>
-    <string name="swap_welcome">Добро пожаловать в F-Droid!</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
     <string name="swap_confirm_connect">Вы хотите получить приложения от %1$s сейчас\?</string>
     <string name="about_source">Исходный код</string>
     <string name="links">Ссылки</string>
@@ -52,7 +52,7 @@
     <string name="theme_dark">Темная</string>
     <string name="pref_language">Язык</string>
     <string name="wifi">Wi-Fi</string>
-    <string name="app_name_full">F-Droid</string>
+    <string name="app_name_full">Origin</string>
     <string name="banner_updating_repositories">Обновление репозиториев</string>
     <string name="repo_details">Репозиторий</string>
     <string name="menu_settings">Настройки</string>
@@ -71,7 +71,7 @@
     <string name="swap_scan_qr">QR-код</string>
     <string name="swap_wifi_device_name">Название устройства</string>
     <string name="swap_connecting">Подключение</string>
-    <string name="crash_dialog_title">Произошел сбой F-Droid</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
     <string name="swap_join_this_hotspot">Помогите своему другу подключиться к вашей точке доступа</string>
     <string name="swap_join_same_wifi_desc">Для обмена с использованием Wi-Fi убедитесь, что вы находитесь в одной сети. Если у вас нет доступа к одной сети, один из вас может создать точку доступа Wi-Fi.</string>
     <string name="swap_success">Обмен прошел успешно!</string>
@@ -90,7 +90,7 @@
     <string name="swap_stopping_wifi">Остановка Wi-Fi…</string>
     <string name="swap_not_visible_wifi">Недоступен через Wi-Fi</string>
     <string name="swap_cant_find_peers">Не можете найти того, кого ищете\?</string>
-    <string name="swap_send_fdroid">Отправить F-Droid</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="apps">Приложения</string>
     <string name="swap_confirm">Подтвердить обмен</string>
     <string name="swap_qr_isnt_for_swap">QR-код, который вы отсканировали, не похож на код обмена.</string>
@@ -172,8 +172,8 @@
     <string name="has_disallow_install_unknown_sources">Неизвестные источники не могут быть добавлены этим пользователем, и это правило распространяется на новые репозитории</string>
     <string name="has_disallow_install_unknown_sources_globally">Администратор вашего устройства не разрешает установку приложений из неизвестных источников, и это правило распространяется на новые репозитории</string>
     <string name="menu_release_channel_beta">Разрешить бета-версии</string>
-    <string name="app_name_basic">F-Droid Basic</string>
-    <string name="about_title_basic">О F-Droid Basic</string>
+    <string name="app_name_basic">Origin Basic</string>
+    <string name="about_title_basic">About Origin Basic</string>
     <string name="repo_add_new_title">Добавить репозиторий</string>
     <string name="repo_exists">Этот репозиторий уже был добавлен.</string>
     <string name="repo_io_error">Ошибка подключения к репозиторию.</string>
@@ -249,9 +249,9 @@
         <item quantity="many">Доступно %1$d обновлений</item>
         <item quantity="other">Доступно %1$d обновлений</item>
     </plurals>
-    <string name="crash_dialog_title_old">Сбой F-Droid</string>
-    <string name="app_name_full_nightly">F-Nightly</string>
-    <string name="app_name_basic_nightly">F-Nightly Basic</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
     <string name="call_to_action_keepandroidopen">F-Droid в опасности. Google меняет способ установки приложений на вашем устройстве. Нам нужна ваша помощь.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org/ru/</string>
     <string name="menu_about">О программе</string>
@@ -418,7 +418,7 @@
     <string name="app_details_incompatible_version">Несовместимо • Установка, скорее всего, завершится сбоем</string>
     <string name="first_start_metered">Вы используете мобильный интернет, при этом будет загружено более 10 МБ. Нажмите Скачать репозитории, чтобы в любом случае начать загрузку.</string>
     <string name="first_start_button">Скачать репозитории</string>
-    <string name="about_text">Приложения на F-Droid — это бесплатное программное обеспечение с открытым исходным кодом (FOSS), которое уважает вашу конфиденциальность и доступно любому желающему для проверки исходного кода, доработки и улучшения.\n\nРаспространение приложений происходит прозрачно, с соблюдением конфиденциальности и подотчетностью, устанавливая стандарт, который побуждает мобильную экосистему к совершенствованию.\n\nВлияние F-Droid измеряется не только количеством опубликованных приложений, но и свободой, доверием и цифровыми правами, которые он помогает защищать.\n\nПомогите F-Droid защищать инновации, создаваемые сообществом, и продолжить нашу миссию открытости, конфиденциальности и расширения прав пользователей.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="about_license_text">Эта программа является свободным программным обеспечением. Вы можете распространять ее и/или изменять в соответствии с условиями General Public License GNU, опубликованной Фондом свободного программного обеспечения, — версии 3 или любой более поздней версии.</string>
     <string name="repo_has_update_error">Ошибки обновления</string>
     <string name="status_downloading">Загрузка: %s/s</string>
@@ -510,7 +510,7 @@
     <string name="onboarding_permission_title">Разрешения</string>
     <string name="onboarding_permission_notifications_title">Уведомления</string>
     <string name="db_closed_migrating">Миграция базы данных…\n\nЭто может занять некоторое время</string>
-    <string name="onboarding_title">Добро пожаловать в F-Droid</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_intro">Ваш надежный источник бесплатных мобильных приложений с открытым исходным кодом</string>
     <string name="onboarding_online">Мы подготовим ваши приложения, пока вы завершаете настройку</string>
     <string name="onboarding_metered_title">Скачать через мобильный интернет</string>

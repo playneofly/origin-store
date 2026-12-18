@@ -6,7 +6,7 @@
     <string name="delete">删除</string>
     <string name="updates">更新</string>
     <string name="no_such_app">找不到此应用。</string>
-    <string name="about_title_full">关于 F-Droid</string>
+    <string name="about_title_full">About Origin</string>
     <string name="about_version">版本</string>
     <string name="app_installed">已安装</string>
     <string name="ok">确定</string>
@@ -34,8 +34,8 @@
     <string name="repo_confirm_delete_title">删除存储库？</string>
     <string name="repo_confirm_delete_body">删除存储库意味着来自该存储库的应用将不再可用。 \n \n注意：之前安装的全部应用会保留在你的设备上。</string>
     <string name="not_on_same_wifi">你的设备与刚添加的本地存储库不在同一个 Wi-Fi 网络！请加入此网络：%s</string>
-    <string name="swap_welcome">欢迎使用 F-Droid！</string>
-    <string name="app_name_full">F-Droid</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
+    <string name="app_name_full">Origin</string>
     <string name="about_source">源代码</string>
     <string name="app_incompatible">不兼容</string>
     <string name="app_inst_known_source">已安装（来自 %s）</string>
@@ -48,7 +48,7 @@
     <string name="bad_fingerprint">指纹无效</string>
     <string name="menu_settings">设置</string>
     <string name="menu_changelog">更新日志</string>
-    <string name="local_repo_running">F-Droid 已准备好交换应用</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="touch_to_configure_local_repo">轻触以查看详细信息以及允许其他人与你交换应用。</string>
     <string name="linking_apks">正在将 APK 链接到存储库……</string>
     <string name="next">下一步</string>
@@ -83,7 +83,7 @@
     <string name="swap_not_visible_wifi">Wi-Fi 下不可见</string>
     <string name="swap_wifi_device_name">设备名称</string>
     <string name="swap_cant_find_peers">找不到你要找的人？</string>
-    <string name="swap_send_fdroid">发送 F-Droid</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="apps">应用</string>
     <string name="swap_connecting">正在连接</string>
     <string name="swap_confirm">确认交换</string>
@@ -92,7 +92,7 @@
     <string name="theme_dark">深色</string>
     <string name="about_license">许可证</string>
     <string name="menu_email">发邮件给作者</string>
-    <string name="crash_dialog_title">F-Droid 已停止运行</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
     <string name="swap_stopping_wifi">正在停止 Wi-Fi…</string>
     <string name="install_error_notify_title">安装 %s 出错</string>
     <string name="installing">正在安装…</string>
@@ -172,8 +172,8 @@
     <string name="has_disallow_install_unknown_sources_globally">你的设备管理员不允许安装来自未知来源的应用，其中包括新的存储库</string>
     <string name="swap_wifi_vpn_conflict">与正在使用的 VPN 冲突！</string>
     <string name="menu_release_channel_beta">允许测试版更新</string>
-    <string name="app_name_basic">F-Droid 基础版</string>
-    <string name="about_title_basic">关于 F-Droid 基础版</string>
+    <string name="app_name_basic">Origin Basic</string>
+    <string name="about_title_basic">About Origin Basic</string>
     <string name="repo_state_fetching">正在获取仓库…</string>
     <string name="repo_state_adding">正在添加仓库…</string>
     <string name="repo_enter_url">手动输入仓库 URL</string>
@@ -248,9 +248,9 @@
     <plurals name="notification_summary_app_updates">
         <item quantity="other">有 %1$d 个更新可用</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid 崩溃了</string>
-    <string name="app_name_full_nightly">F-Nightly</string>
-    <string name="app_name_basic_nightly">F-Nightly 基础版</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
     <string name="call_to_action_keepandroidopen">F-Droid 正面临威胁。Google 正在改变您在您的设备上安装应用的方式。我们需要您的帮助。</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="menu_about">关于</string>
@@ -334,7 +334,7 @@
     <string name="pref_proxy_enabled">使用 %s 连接</string>
     <string name="pref_proxy_hint">代理的预期格式为 host:port</string>
     <string name="pref_proxy_error">无效的代理格式</string>
-    <string name="about_text">F-Droid 上的应用自由开源（FOSS），尊重您的隐私，任何人均可查看源代码，基于源码构建并进行改进。\n\n应用分发透明、尊重隐私、负责，设立了激励移动生态做得更好的标准。\n\nF-Droid 的影响力不仅通过所发布应用衡量，更通过其帮助守护的自由、信任和数字权利。\n\n帮助 F-Droid 守护社区驱动的创新和延续我们开放、隐私和赋能用户的使命。</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="about_license_text">本应用是自由软件。您可以按照自由软件基金会发布的 GNU 通用公共许可证第三版或任何之后的版本的条款重新分发或修改它。</string>
     <string name="dialog_metered_title">继续使用移动数据吗？</string>
     <string name="dialog_metered_text">根据您的数据套餐下载 %1$s 会造成费用</string>
@@ -491,7 +491,7 @@
     <string name="pref_auto_app_updates_only_always">每天更新（即使用手机流量）</string>
     <string name="pref_auto_updates_only_immediately">尽可能快</string>
     <string name="pref_auto_updates_summary_immediately">一有更新就下载和更新应用</string>
-    <string name="onboarding_title">欢迎来到 F-Droid</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_intro">您信赖的自由和开源移动应用之家</string>
     <string name="onboarding_online">当您进行设置时，我们会准备好您的应用</string>
     <string name="onboarding_metered_title">用手机流量下载</string>

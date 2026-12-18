@@ -23,12 +23,12 @@
     <string name="next">التالي</string>
     <string name="theme">السمة</string>
     <string name="repo_confirm_delete_title">احذف المستودع؟</string>
-    <string name="app_name_full">إف-درويد</string>
+    <string name="app_name_full">Origin</string>
     <string name="SignatureMismatch">الإصدار الجديد يحتوي على مفتاح مختلف عن القديم. لتثبيت الإصدار الجديد، يجب أن يتم إلغاء تثبيت القديم أولًا. يرجى القيام بذلك وإعادة المحاولة مرة أخرى. (علمًا أنه عند إلغاء التثبيت سيتم محو البيانات الداخلية المخزنة من قِبل التطبيق)</string>
     <string name="installIncompatible">التطبيق غير متوافق مع جهازك. هل تريد تثبيته على أي حال؟</string>
     <string name="menu_email">أرسل بريد إلكتروني إلى المؤلف</string>
     <string name="no_such_app">لم يُعثر على مثل هذا التطبيق.</string>
-    <string name="about_title_full">معلومات عن اف-درويد</string>
+    <string name="about_title_full">About Origin</string>
     <string name="about_source">المصدر البرمجي</string>
     <string name="about_license">الرخصة</string>
     <string name="app_incompatible">غير متوافق</string>
@@ -46,7 +46,7 @@
     <string name="menu_changelog">سجلّ التغييرات</string>
     <string name="menu_upgrade">تحديث</string>
     <string name="display">المظهر</string>
-    <string name="local_repo_running">اف-درويد على استعداد للتبديل</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="touch_to_configure_local_repo">استخدم اللمس لعرض تفاصيل والسماح للآخرين بمبادلة تطبيقاتك.</string>
     <string name="linking_apks">ربط ملفات APK التي في المستودعات…</string>
     <string name="icon">أيقونة</string>
@@ -68,7 +68,7 @@
     <string name="swap_view_available_networks">اضغط لفتح الشبكات المتاحة</string>
     <string name="swap_switch_to_wifi">انقر للتحول إلى شبكة Wi-Fi</string>
     <string name="open_qr_code_scanner">افتح ماسح رمز QR</string>
-    <string name="swap_welcome">مرحباً في اف-درويد!</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
     <string name="swap_confirm_connect">هل ترغب في الحصول على التطبيقات من %1$s الآن؟</string>
     <string name="swap_scan_or_type_url">شخص واحد يحتاج إلى فحص الرمز، أو كتابة عنوان الرابط الآخر في المتصفح.</string>
     <string name="swap_choose_apps">اختر تطبيقات</string>
@@ -86,7 +86,7 @@
     <string name="swap_not_visible_wifi">غير ظاهر عبر Wi-Fi</string>
     <string name="swap_wifi_device_name">اسم الجهاز</string>
     <string name="swap_cant_find_peers">ألّا تجد مَن تبحث عنه؟</string>
-    <string name="swap_send_fdroid">أرسل اف-درويد</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="apps">التطبيقات</string>
     <string name="swap_connecting">جارٍ الاتصال</string>
     <string name="swap_confirm">تأكيد المبادلة</string>
@@ -95,7 +95,7 @@
     <string name="installing">جارٍ التثبيت…</string>
     <string name="theme_light">فاتحة</string>
     <string name="theme_dark">داكنة</string>
-    <string name="crash_dialog_title">لقد تعطل اف-درويد</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
     <string name="update_auto_install">ثبِّت التحديثات تلقائيًا</string>
     <string name="versions">النُسخ</string>
     <string name="main_menu__swap_nearby">قريب منك</string>
@@ -175,8 +175,8 @@
     <string name="has_disallow_install_unknown_sources_globally">لا يسمح مسؤول جهازك بتثبيت التطبيقات من مصادر غير معروفة، والتي تتضمن مستودعات جديدة</string>
     <string name="swap_wifi_vpn_conflict">يتعارض مع VPN النشط!</string>
     <string name="menu_release_channel_beta">اسمح بتحديثات النسخة التجريبية</string>
-    <string name="app_name_basic">إف-درويد البسيط</string>
-    <string name="about_title_basic">حول إف-درويد البسيط</string>
+    <string name="app_name_basic">Origin Basic</string>
+    <string name="about_title_basic">About Origin Basic</string>
     <string name="repo_add_new_title">أضف مستودع</string>
     <string name="repo_intro">يعد المستودع مصدرًا إضافيًا للتطبيقات. تتمتع تطبيقات الجهات الخارجية التي تضيفها هنا بمعايير مختلفة عن تلك التي توفر التطبيقات بُنيت بواسطة F-Droid نفسها. \n \nيُرجى التأكد من أن المستودع الذي تضيفه جدير بالثقة.</string>
     <string name="repo_state_fetching">جارٍ جلب المستودع…</string>
@@ -261,7 +261,7 @@
         <item quantity="many">يتوفر %1$d تحديث</item>
         <item quantity="other">يتوفر %1$d تحديث</item>
     </plurals>
-    <string name="app_name_full_nightly">F-Nightly</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
     <string name="menu_about">عن</string>
     <string name="menu_discover">استكشف</string>
     <string name="menu_apps_my">تطبيقاتي</string>
@@ -299,10 +299,10 @@
     <string name="technical_info">معلومات تقنية</string>
     <string name="package_name">اسم الحزمة:</string>
     <string name="installed_version">الإصدار المُثبَّت:</string>
-    <string name="crash_dialog_title_old">F-Droid إنهار</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
     <string name="call_to_action_keepandroidopen">متجر F-Droid مهدد بالخطر. جوجل بصدد تغيير الطريقة التي تثبت بها التطبيقات على جهازك. نحن بحاجة لمساعدتكم.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
-    <string name="app_name_basic_nightly">F-Nightly Basic</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
     <string name="ipfsgw_summary_new">نزّل التطبيقات باستخدام نقاط نهاية ويب IPFS</string>
     <string name="first_start_intro">للبدء، زامِن مستودعات التطبيقات</string>
     <string name="first_start_offline">أنت غير متصل بالإنترنت. اتصل بالإنترنت للبدء.</string>
@@ -347,7 +347,7 @@
     <string name="pref_proxy_enabled">يستخدم %s للاتصال</string>
     <string name="pref_proxy_hint">من المتوقع أن يكون الوسيط بتنسيق المضيف:منفذ</string>
     <string name="pref_proxy_error">صيغة الوسيط غير صالحة</string>
-    <string name="about_text">التطبيقات على متجر \"إف-درويد\" (F-Droid) هي برمجيات حرة ومفتوحة المصدر، تحترم خصوصيتك، مصدرها البرمجي متاح للجميع للاطلاع عليه والبناء فوقه وتحسينه.\n\nتوزيع التطبيقات يتسم بالشفافية واحترام الخصوصية والمسؤولية، مما يضع معياراً يتحدى منظومة الهواتف المحمولة لتقديم الأفضل.\n\nلا يُقاس تأثير \"إف-درويد\" بعدد التطبيقات المنشورة فحسب، بل بالحرية والثقة والخدمات الرقمية التي يساعد في حمايتها.\n\nساعد \"إف-درويد\" في حماية الابتكار القائم على المجتمع ومواصلة مهمتنا في الانفتاح والخصوصية وتمكين المستخدم.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="about_license_text">هذا البرنامج هو برمجية حرة. يمكنك إعادة توزيعه و/أو تعديله بموجب شروط رخصة جنو العمومية كما نشرتها مؤسسة البرمجيات الحرة، سواء الإصدار الثالث من الرخصة، أو أي إصدار لاحق.</string>
     <string name="dialog_metered_title">استمر باستخدام بيانات الجوّال؟</string>
     <string name="dialog_metered_text">قد تترتب رسوم على تنزيل %1$s وذلك حسب باقة البيانات الخاصة بك</string>
@@ -528,7 +528,7 @@ W    <string name="status_downloading">ينزل بسرعة %s/ث</string>
     <string name="pref_auto_updates_summary_immediately">نزّل التطبيقات وحدّثها فور توفر أي تحديث</string>
     <string name="onboarding_metered_title">تنزيل باستخدام بيانات الهاتف</string>
     <string name="onboarding_permission_title">الصلاحيات</string>
-    <string name="onboarding_title">اهلا بك في إف-درويد</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_permission_summary">إف-درويد يحتاج هذه الصلاحيات ليعمل بشكل ملائم</string>
     <string name="onboarding_permission_notifications_title">الاشعارات</string>
     <string name="onboarding_permission_notifications_summary">تخبرك عند توفر تحديثات</string>

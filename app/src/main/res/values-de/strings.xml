@@ -6,7 +6,7 @@
     <string name="delete">Löschen</string>
     <string name="updates">Aktualisierungen</string>
     <string name="no_such_app">Keine solche App gefunden.</string>
-    <string name="about_title_full">Über F-Droid</string>
+    <string name="about_title_full">About Origin</string>
     <string name="about_version">Version</string>
     <string name="app_installed">Installiert</string>
     <string name="app_inst_known_source">Installiert (aus %s)</string>
@@ -29,7 +29,7 @@
     <string name="menu_source">Quellcode</string>
     <string name="menu_upgrade">Aktualisieren</string>
     <string name="display">Anzeige</string>
-    <string name="local_repo_running">F-Droid ist zum Tausch bereit</string>
+    <string name="local_repo_running">Origin is ready to share</string>
     <string name="touch_to_configure_local_repo">Berühren, um die Details anzusehen und anderen einen App-Tausch mit dir zu ermöglichen.</string>
     <string name="deleting_repo">Aktuelle Paketquelle löschen …</string>
     <string name="linking_apks">APKs mit der Paketquelle verknüpfen …</string>
@@ -45,7 +45,7 @@
     <string name="swap_no_wifi_network">Noch kein Netzwerk</string>
     <string name="swap_view_available_networks">Antippen, um verfügbare Netzwerke zu öffnen</string>
     <string name="open_qr_code_scanner">QR-Code-Scanner öffnen</string>
-    <string name="swap_welcome">Willkommen bei F-Droid!</string>
+    <string name="swap_welcome">Welcome to Origin!</string>
     <string name="swap_confirm_connect">Möchtest du jetzt Apps von %1$s erhalten?</string>
     <string name="about_source">Quellcode</string>
     <string name="app_incompatible">Inkompatibel</string>
@@ -55,12 +55,12 @@
     <string name="banner_updating_repositories">Paketquellenaktualisierung</string>
     <string name="pref_language">Sprache</string>
     <string name="wifi">WLAN</string>
-    <string name="app_name_full">F-Droid</string>
+    <string name="app_name_full">Origin</string>
     <string name="menu_changelog">Änderungen</string>
     <string name="more">Mehr</string>
     <string name="menu_overflow_description">Weitere Optionen</string>
     <string name="less">Weniger</string>
-    <string name="swap_send_fdroid">F-Droid senden</string>
+    <string name="swap_send_fdroid">Send Origin</string>
     <string name="apps">Apps</string>
     <string name="swap_connecting">Verbindungsaufbau</string>
     <string name="theme_light">Hell</string>
@@ -93,7 +93,7 @@
     <string name="swap_join_same_wifi_desc">Um über WLAN zu tauschen, musst du dich im selben Netzwerk befinden. Wenn du keinen gemeinsamen Netzwerkzugang hast, kann einer von euch einen WLAN-Hotspot einrichten.</string>
     <string name="swap_nearby">Direktübertragung</string>
     <string name="about_license">Lizenz</string>
-    <string name="crash_dialog_title">F-Droid ist abgestürzt</string>
+    <string name="crash_dialog_title">Origin has stopped</string>
     <string name="menu_email">Eine E-Mail an den Autor senden</string>
     <string name="swap_stopping_wifi">WLAN anhalten …</string>
     <string name="install_error_notify_title">Fehler beim Installieren von %s</string>
@@ -174,8 +174,8 @@
     <string name="has_disallow_install_unknown_sources_globally">Dein Geräteadministrator lässt die Installation von Apps aus unbekannten Quellen nicht zu, das schließt neue Paketquellen ein</string>
     <string name="swap_wifi_vpn_conflict">Konflikte mit aktivem VPN!</string>
     <string name="menu_release_channel_beta">Beta-Updates zulassen</string>
-    <string name="app_name_basic">F-Droid Basic</string>
-    <string name="about_title_basic">Über F-Droid Basic</string>
+    <string name="app_name_basic">Origin Basic</string>
+    <string name="about_title_basic">About Origin Basic</string>
     <string name="repo_io_error">Fehler beim Verbindungsaufbau zum Repository.</string>
     <string name="turn_on_wifi">WLAN einschalten</string>
     <string name="repo_add_new_title">Repository hinzufügen</string>
@@ -248,9 +248,9 @@
         <item quantity="one">%1$d Aktualisierung verfügbar</item>
         <item quantity="other">%1$d Aktualisierungen verfügbar</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid ist abgestürzt</string>
-    <string name="app_name_full_nightly">F-Nightly</string>
-    <string name="app_name_basic_nightly">F-Nightly Basic</string>
+    <string name="crash_dialog_title_old">Origin had stopped</string>
+    <string name="app_name_full_nightly">Origin Nightly</string>
+    <string name="app_name_basic_nightly">Origin Basic Nightly</string>
     <string name="call_to_action_keepandroidopen">F-Droid ist in Gefahr. Google ändert die Art und Weise, wie du Apps auf deinem Gerät installierst. Wir brauchen deine Hilfe.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="menu_about">Über</string>
@@ -334,7 +334,7 @@
     <string name="pref_proxy_enabled">Verwendet %s für die Verbindung</string>
     <string name="pref_proxy_hint">Der Proxy muss im Format „Host:Port“ angegeben werden</string>
     <string name="pref_proxy_error">Ungültiges Proxy-Format</string>
-    <string name="about_text">Die Apps auf F-Droid sind freie und quelloffene Software (FOSS), sie respektieren deine Privatsphäre und stehen jedem offen, der den Quellcode einsehen, darauf aufbauen und ihn verbessern möchte.\n\nDie App-Verteilung ist transparent, datenschutzkonform und nachvollziehbar und setzt damit einen Standard, der das mobile Ökosystem zu mehr Engagement herausfordert.\n\nDie Bedeutung von F-Droid misst sich nicht nur an der Anzahl der veröffentlichten Apps, sondern auch an der Freiheit, dem Vertrauen und den digitalen Rechten, zu deren Schutz es beiträgt.\n\nHilf F-Droid dabei, gemeinschaftsgetriebene Innovation zu schützen und unsere Mission von Offenheit, Datenschutz und Nutzerbestimmung fortzusetzen.</string>
+    <string name="about_text">Origin is an open-source Android app store focused on making free and open-source apps easy to discover and install.\n\nOrigin is based on the F-Droid client and retains its core open-source app-distribution technology. The project is independently branded; app repositories remain responsible for the apps and metadata they publish.\n\nYou can inspect, study, and improve Origin's source code under its applicable open-source license.</string>
     <string name="about_license_text">Dieses Programm ist Freie Software. Du darfst es unter den Bedingungen der GNU General Public License, wie sie von der Free Software Foundation veröffentlicht wurde, weitergeben und/oder verändern, und zwar entweder gemäß Version 3 der Lizenz oder einer späteren Version.</string>
     <string name="dialog_metered_title">Mit mobilen Daten fortsetzen?</string>
     <string name="dialog_metered_text">Für das Herunterladen von %1$s können je nach Datentarif Gebühren anfallen</string>
@@ -497,7 +497,7 @@
     <string name="pref_auto_updates_only_immediately">So bald wie möglich</string>
     <string name="pref_auto_updates_summary_immediately">Apps herunterladen und aktualisieren, sobald eine Aktualisierung verfügbar ist</string>
     <string name="onboarding_permission_install_apps_summary">Erforderlich für das Installieren und Aktualisieren von Apps\nNavigiere nach der Genehmigung zurück</string>
-    <string name="onboarding_title">Willkommen bei F-Droid</string>
+    <string name="onboarding_title">Welcome to Origin</string>
     <string name="onboarding_intro">Deine vertrauenswürdige Quelle für freie und quelloffene mobile Apps</string>
     <string name="onboarding_permission_summary">F-Droid benötigt diese Berechtigungen, um ordnungsgemäß zu funktionieren</string>
     <string name="onboarding_permission_install_apps_title">Apps installieren</string>
