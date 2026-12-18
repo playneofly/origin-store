@@ -3,13 +3,15 @@ package org.fdroid.ui.settings
 import android.content.Intent
 import android.net.Uri
 import android.os.Build.VERSION.SDK_INT
-import android.provider.Settings.ACTION_APP_LOCALE_SETTINGS
 import android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS
 import android.provider.Settings.EXTRA_APP_PACKAGE
 import android.widget.Toast
 import android.widget.Toast.LENGTH_SHORT
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import androidx.activity.result.contract.ActivityResultContracts.CreateDocument
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -27,12 +29,14 @@ import androidx.compose.material.icons.filled.SystemSecurityUpdateWarning
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material.icons.filled.Update
 import androidx.compose.material.icons.filled.UpdateDisabled
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -111,6 +115,7 @@ fun Settings(
     val context = LocalContext.current
     val res = LocalResources.current
     var showAppIconDialog by rememberSaveable { mutableStateOf(false) }
+    var showLanguageDialog by rememberSaveable { mutableStateOf(false) }
     ProvidePreferenceLocals(model.prefsFlow) {
       val showProxyError = remember { mutableStateOf(false) }
       val proxyState = rememberPreferenceState(PREF_KEY_PROXY, PREF_DEFAULT_PROXY)
@@ -160,26 +165,19 @@ fun Settings(
             },
             summary = { Text(text = stringResource(R.string.pref_dyn_colors_summary)) },
           )
-        if (SDK_INT >= 33)
-          preference(
-            key = "languages",
-            icon = {
-              Icon(
-                imageVector = Icons.Default.Translate,
-                contentDescription = null,
-                modifier = Modifier.semantics { hideFromAccessibility() },
-              )
-            },
-            title = { Text(stringResource(R.string.pref_language)) },
-            summary = { Text(stringResource(R.string.pref_language_summary)) },
-            onClick = {
-              val intent =
-                Intent(ACTION_APP_LOCALE_SETTINGS).apply {
-                  setData(Uri.fromParts("package", context.packageName, null))
-                }
-              context.startActivitySafe(intent)
-            },
-          )
+        preference(
+          key = "languages",
+          icon = {
+            Icon(
+              imageVector = Icons.Default.Translate,
+              contentDescription = null,
+              modifier = Modifier.semantics { hideFromAccessibility() },
+            )
+          },
+          title = { Text(stringResource(R.string.pref_language)) },
+          summary = { Text(stringResource(R.string.pref_language_summary)) },
+          onClick = { showLanguageDialog = true },
+        )
         if (SDK_INT >= 26)
           preference(
             key = "notifications",
@@ -435,6 +433,38 @@ fun Settings(
         )
       }
     }
+    if (showLanguageDialog)
+      AlertDialog(
+        onDismissRequest = { showLanguageDialog = false },
+        title = { Text(stringResource(R.string.pref_language)) },
+        text = {
+          Column {
+            TextButton(
+              onClick = {
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("fa"))
+                showLanguageDialog = false
+              },
+            ) { Text("پارسی") }
+            TextButton(
+              onClick = {
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("en"))
+                showLanguageDialog = false
+              },
+            ) { Text("English") }
+            TextButton(
+              onClick = {
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("he"))
+                showLanguageDialog = false
+              },
+            ) { Text("اسراییلی") }
+          }
+        },
+        confirmButton = {
+          TextButton(onClick = { showLanguageDialog = false }) {
+            Text(stringResource(R.string.cancel))
+          }
+        },
+      )
     if (showAppIconDialog)
       AppIconDialog(
         currentAppIcon = model.currentAppIconFlow.collectAsStateWithLifecycle().value,

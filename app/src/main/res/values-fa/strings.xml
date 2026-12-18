@@ -342,7 +342,7 @@
     <string name="notification_installing_confirmation">زدن برای تأیید</string>
     <string name="install_history_delete_ally">حذف تاریخچهٔ نصب</string>
     <string name="sort_by_latest">مرتّب بر اساس به‌روز رسانی</string>
-    <string name="pref_language_summary">گشودن تنظیمات زبان سامانه</string>
+    <string name="pref_language_summary">تغییر زبان درون Origin</string>
     <string name="pref_mirror_chooser_summary_prefer_foreign">ترجیح از کشورهای دیگر</string>
     <string name="pref_proxy_title">وصل شدن از طریق پیشکار ساکس</string>
     <string name="pref_proxy_enabled">استفاده از %s برای وصل شدن</string>
