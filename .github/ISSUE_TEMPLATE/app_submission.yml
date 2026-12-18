@@ -1,0 +1,76 @@
+name: App submission
+description: Propose an Android app for the Origin Store catalog
+title: "[App submission]: "
+labels: ["app-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit only apps you own or are authorized to represent. Never attach signing keys, passwords, or private credentials. A proposal is not an automatic approval.
+  - type: input
+    id: app_name
+    attributes:
+      label: App name
+      placeholder: Example App
+    validations:
+      required: true
+  - type: input
+    id: package_id
+    attributes:
+      label: Android package ID
+      placeholder: com.example.app
+    validations:
+      required: true
+  - type: input
+    id: publisher_url
+    attributes:
+      label: Official publisher or project URL
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Public source-code URL (if available)
+      placeholder: https://github.com/example/app
+    validations:
+      required: false
+  - type: input
+    id: release_url
+    attributes:
+      label: Official release or download URL
+      placeholder: https://example.com/downloads
+    validations:
+      required: false
+  - type: input
+    id: license
+    attributes:
+      label: License and redistribution terms
+      placeholder: Apache-2.0, GPL-3.0, proprietary with publisher permission, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: distribution
+    attributes:
+      label: Requested distribution method
+      description: Explain whether this is a trusted repository, publisher-hosted APK, or official-store listing. Include written permission if redistribution is required.
+    validations:
+      required: true
+  - type: input
+    id: signing_fingerprint
+    attributes:
+      label: APK signing certificate SHA-256 fingerprint (if available)
+      placeholder: 64 hexadecimal characters
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I am the developer or am authorized to submit this app.
+          required: true
+        - label: I have not included private keys, passwords, or access tokens.
+          required: true
+        - label: The app and its distribution comply with applicable laws and Origin's safety requirements.
+          required: true
