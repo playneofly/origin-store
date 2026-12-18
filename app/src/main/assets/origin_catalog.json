@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "origin-main",
   "catalogName": "Origin Store",
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "updatedAt": "2026-12-19",
   "categories": [
     {
@@ -213,6 +213,138 @@
       "listingUrl": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
       "publisherUrl": "https://www.khanacademy.org/",
       "installPolicy": "official_store_handoff",
+      "featured": false
+    },
+    {
+      "id": "antennapod",
+      "name": "AntennaPod",
+      "packageName": "de.danoeh.antennapod",
+      "categoryId": "media",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/de.danoeh.antennapod/",
+      "publisherUrl": "https://antennapod.org/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "feeder",
+      "name": "Feeder",
+      "packageName": "com.nononsenseapps.feeder",
+      "categoryId": "media",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/com.nononsenseapps.feeder/",
+      "publisherUrl": "https://feeder.co/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "davx5",
+      "name": "DAVx⁵",
+      "packageName": "at.bitfire.davdroid",
+      "categoryId": "productivity",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/at.bitfire.davdroid/",
+      "publisherUrl": "https://www.davx5.com/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "breezy-weather",
+      "name": "Breezy Weather",
+      "packageName": "org.breezyweather",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.breezyweather/",
+      "publisherUrl": "https://breezy-weather.github.io/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "organic-maps",
+      "name": "Organic Maps",
+      "packageName": "app.organicmaps",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/app.organicmaps/",
+      "publisherUrl": "https://organicmaps.app/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "ankidroid",
+      "name": "AnkiDroid: Flashcards",
+      "packageName": "com.ichi2.anki",
+      "categoryId": "education",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/com.ichi2.anki/",
+      "publisherUrl": "https://ankidroid.org/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "opentracks",
+      "name": "OpenTracks",
+      "packageName": "de.dennisguse.opentracks",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/de.dennisguse.opentracks/",
+      "publisherUrl": "https://opentracksapp.com/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "loop-habit-tracker",
+      "name": "Loop Habit Tracker",
+      "packageName": "org.isoron.uhabits",
+      "categoryId": "productivity",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.isoron.uhabits/",
+      "publisherUrl": "https://loophabits.org/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "keepassdx",
+      "name": "KeePassDX",
+      "packageName": "com.kunzisoft.keepass.free",
+      "categoryId": "tools",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/com.kunzisoft.keepass.free/",
+      "publisherUrl": "https://www.keepassdx.com/",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "markor",
+      "name": "Markor",
+      "packageName": "net.gsantner.markor",
+      "categoryId": "productivity",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/net.gsantner.markor/",
+      "publisherUrl": "https://github.com/gsantner/markor",
+      "installPolicy": "trusted_repository",
+      "featured": false
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "packageName": "org.wikipedia",
+      "categoryId": "education",
+      "kind": "app",
+      "distribution": "fdroid_repository",
+      "listingUrl": "https://f-droid.org/packages/org.wikipedia/",
+      "publisherUrl": "https://www.wikipedia.org/",
+      "installPolicy": "trusted_repository",
       "featured": false
     }
   ]
